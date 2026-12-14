@@ -17,6 +17,16 @@ Aplicativo de calculadora mobile desenvolvido em **React Native + TypeScript** c
 - **Expo** — ambiente de desenvolvimento
 - **React Hooks** — gerenciamento de estado
 
+## 📁 Estrutura do projeto
+
+```
+CalculadoraRN/
+├── App.tsx
+├── app.json
+├── package.json
+└── ...
+```
+
 ## ⚙️ Como rodar o projeto
 
 ### Pré-requisitos
@@ -25,7 +35,7 @@ Aplicativo de calculadora mobile desenvolvido em **React Native + TypeScript** c
 
 ### Passo a passo
 
-\`\`\`bash
+```bash
 # Clone o repositório
 git clone https://github.com/Gabriel-Sarmento250/CalculadoraRN.git
 
@@ -37,13 +47,15 @@ npm install
 
 # Inicie o projeto
 npx expo start
-\`\`\`
+```
 
 Depois é só escanear o QR Code com o app **Expo Go** no celular. 📱
 
 ## 👤 Autor
 
 **Gabriel Sarmento Visconti**
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas
-- 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-sarmento-visconti)
-- 📧 gabrielsarmentovisconti@gmail.com
+
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
+📍 Guarulhos, SP
+💼 [LinkedIn](https://www.linkedin.com/in/gabriel-sarmento-visconti)
+📧 gabrielsarmentovisconti@gmail.com
